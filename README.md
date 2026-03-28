@@ -2,6 +2,10 @@
 
 A comprehensive ERP system for garment manufacturing and export business management.
 
+
+<img width="1280" height="640" alt="BlueB-Dev" src="https://github.com/user-attachments/assets/5cdefed4-4908-4132-ab97-f2f93e8b6de3" />
+
+
 ## Features
 
 - **Job Management** - Create and manage export jobs with full tracking
